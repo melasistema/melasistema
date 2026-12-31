@@ -60,6 +60,7 @@ Building for the web since 2009 alongside startups, companies and agencies. Thes
 | [**ARKHEIN**](https://arkhein.melasistema.com/) | Command your silicon. Own your memory. A sovereign macOS agent. | [source](https://github.com/melasistema/arkhein) |
 | [**ANDARTIS**](https://docs.andartis.it/) | A private fleet of tiny neural networks, trained only on your data. | [source](https://github.com/melasistema/andartis) |
 | [**INTENTIO**](https://intentio.melasistema.com/) | A bounded space where AI pays attention. | [source](https://github.com/melasistema/intentio) |
+| [**Mela Company Desk**](https://mela-company-desk.melasistema.com) | Joins CRM, ERP, e-invoices and documents, with one-click lists, a weekly briefing and an optional AI assistant, local or hosted. | [source](https://github.com/melasistema/mela-company-desk) |
 
 **Web & tooling**
 
